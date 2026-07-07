@@ -14,7 +14,14 @@ import plotly.express as px
 import plotly.graph_objects as go
 from textblob import TextBlob
 from datetime import datetime
+import nltk
 
+for corpus in ["punkt", "punkt_tab", "averaged_perceptron_tagger_eng",
+               "wordnet", "conll2000", "movie_reviews"]:
+    try:
+        nltk.download(corpus, quiet=True)
+    except Exception:
+        pass
 # --------------------------------------------------------------------------
 # PAGE CONFIG
 # --------------------------------------------------------------------------
