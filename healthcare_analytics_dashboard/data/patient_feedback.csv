@@ -1,0 +1,601 @@
+patient_id,visit_date,department,doctor,age,gender,wait_time_minutes,satisfaction_score,feedback_text
+P00384,2025-01-01,Emergency,Dr. Das,43,Other,29,2,Poor communication from the front desk about my reports.
+P00188,2025-01-02,General Medicine,Dr. Reddy,79,Female,26,1,I did not feel my concerns were taken seriously by the doctor.
+P00029,2025-01-03,Pediatrics,Dr. Nair,50,Female,51,2,"Disappointing experience, the follow up instructions were unclear."
+P00041,2025-01-04,General Medicine,Dr. Gupta,43,Male,20,5,"Wonderful experience, everyone was professional and caring."
+P00435,2025-01-05,Neurology,Dr. Verma,58,Female,34,3,"Average waiting time, the consultation was fairly standard."
+P00185,2025-01-06,Gynecology,Dr. Menon,11,Male,26,3,"Reasonable experience overall, no major complaints or praises."
+P00526,2025-01-06,General Medicine,Dr. Gupta,1,Other,29,3,The service was acceptable but could be improved in some areas.
+P00281,2025-01-07,Gynecology,Dr. Desai,69,Other,25,5,"Wonderful experience, everyone was professional and caring."
+P00223,2025-01-09,Gynecology,Dr. Menon,14,Female,35,3,"It was an ordinary visit, similar to other clinics I have been to."
+P00321,2025-01-10,Cardiology,Dr. Kapoor,63,Male,32,3,"Reasonable experience overall, no major complaints or praises."
+P00444,2025-01-10,Pediatrics,Dr. Sharma,39,Female,38,3,"Reasonable experience overall, no major complaints or praises."
+P00585,2025-01-10,ENT,Dr. Joshi,6,Other,31,3,"The doctor was fine, though the appointment felt a bit rushed."
+P00308,2025-01-11,ENT,Dr. Joshi,13,Female,15,3,"Reasonable experience overall, no major complaints or praises."
+P00087,2025-01-13,Gynecology,Dr. Desai,74,Female,12,3,"The visit was okay, nothing special but nothing bad either."
+P00409,2025-01-13,General Medicine,Dr. Reddy,90,Other,5,3,"Average waiting time, the consultation was fairly standard."
+P00448,2025-01-14,Dermatology,Dr. Iyer,86,Male,18,5,I was seen quickly and the whole visit felt well organized.
+P00478,2025-01-14,Neurology,Dr. Verma,33,Male,49,3,"The staff were courteous, the process took the usual amount of time."
+P00128,2025-01-15,Orthopedics,Dr. Rao,34,Other,14,3,"The doctor was fine, though the appointment felt a bit rushed."
+P00112,2025-01-16,Emergency,Dr. Das,19,Female,25,4,"Excellent care, the nurses checked on me regularly and were kind."
+P00174,2025-01-19,ENT,Dr. Pillai,47,Female,7,3,"Average waiting time, the consultation was fairly standard."
+P00232,2025-01-20,Orthopedics,Dr. Singh,57,Female,2,4,Quick diagnosis and the treatment plan was explained in detail.
+P00071,2025-01-21,Dermatology,Dr. Iyer,80,Male,29,2,The staff was rude and unhelpful during my visit.
+P00413,2025-01-21,General Medicine,Dr. Reddy,44,Female,17,4,Very short wait time and the staff was friendly throughout.
+P00443,2025-01-21,Cardiology,Dr. Mehta,7,Other,40,2,Billing was confusing and nobody could explain the charges clearly.
+P00135,2025-01-22,Orthopedics,Dr. Singh,7,Female,28,3,"The visit was okay, nothing special but nothing bad either."
+P00588,2025-01-22,Gynecology,Dr. Desai,89,Female,20,5,"Excellent care, the nurses checked on me regularly and were kind."
+P00122,2025-01-23,General Medicine,Dr. Reddy,85,Female,22,3,The service was acceptable but could be improved in some areas.
+P00057,2025-01-26,Dermatology,Dr. Iyer,6,Male,48,3,"It was an ordinary visit, similar to other clinics I have been to."
+P00073,2025-01-27,General Medicine,Dr. Gupta,40,Other,11,4,I felt genuinely heard by my doctor. Great experience overall.
+P00400,2025-01-27,Dermatology,Dr. Iyer,27,Male,33,3,"The visit was okay, nothing special but nothing bad either."
+P00427,2025-01-27,Neurology,Dr. Verma,84,Female,39,3,"It was an ordinary visit, similar to other clinics I have been to."
+P00049,2025-01-29,Emergency,Dr. Das,15,Female,44,3,"The visit was okay, nothing special but nothing bad either."
+P00382,2025-01-29,Neurology,Dr. Chatterjee,90,Female,50,4,I was seen quickly and the whole visit felt well organized.
+P00214,2025-01-30,Neurology,Dr. Verma,11,Male,17,5,I was seen quickly and the whole visit felt well organized.
+P00567,2025-01-30,Emergency,Dr. Khan,5,Other,7,5,The doctor was patient and answered all of my questions calmly.
+P00002,2025-01-31,ENT,Dr. Joshi,12,Male,33,1,The appointment got delayed with no updates given to patients.
+P00375,2025-01-31,ENT,Dr. Pillai,49,Other,15,5,The facility was clean and the process was smooth and efficient.
+P00215,2025-02-01,Dermatology,Dr. Bose,64,Other,7,3,"Average waiting time, the consultation was fairly standard."
+P00284,2025-02-02,General Medicine,Dr. Gupta,12,Female,46,2,"Disappointing experience, the follow up instructions were unclear."
+P00389,2025-02-03,Cardiology,Dr. Kapoor,24,Other,16,4,I was seen quickly and the whole visit felt well organized.
+P00376,2025-02-05,Gynecology,Dr. Desai,79,Other,34,3,"Reasonable experience overall, no major complaints or praises."
+P00111,2025-02-07,Pediatrics,Dr. Nair,17,Other,41,1,The room was not very clean and the wait was uncomfortable.
+P00243,2025-02-07,ENT,Dr. Joshi,51,Female,37,4,The facility was clean and the process was smooth and efficient.
+P00131,2025-02-08,Pediatrics,Dr. Sharma,39,Female,36,3,"It was an ordinary visit, similar to other clinics I have been to."
+P00442,2025-02-08,Orthopedics,Dr. Rao,49,Other,70,1,"Disappointing experience, the follow up instructions were unclear."
+P00412,2025-02-09,Pediatrics,Dr. Nair,51,Female,20,5,The doctor was extremely attentive and explained everything clearly.
+P00482,2025-02-10,Gynecology,Dr. Desai,20,Female,42,3,"The staff were courteous, the process took the usual amount of time."
+P00159,2025-02-13,Orthopedics,Dr. Rao,56,Male,22,3,"It was an ordinary visit, similar to other clinics I have been to."
+P00198,2025-02-13,Neurology,Dr. Chatterjee,46,Other,43,4,The facility was clean and the process was smooth and efficient.
+P00407,2025-02-13,Dermatology,Dr. Iyer,55,Male,43,5,"Excellent care, the nurses checked on me regularly and were kind."
+P00051,2025-02-15,Dermatology,Dr. Bose,56,Male,2,5,I felt genuinely heard by my doctor. Great experience overall.
+P00263,2025-02-15,Cardiology,Dr. Mehta,52,Female,29,4,The doctor was extremely attentive and explained everything clearly.
+P00156,2025-02-16,Emergency,Dr. Das,29,Female,34,4,The doctor was extremely attentive and explained everything clearly.
+P00467,2025-02-17,Orthopedics,Dr. Rao,82,Other,6,4,I was seen quickly and the whole visit felt well organized.
+P00194,2025-02-18,General Medicine,Dr. Reddy,84,Female,44,3,"The staff were courteous, the process took the usual amount of time."
+P00556,2025-02-18,General Medicine,Dr. Reddy,51,Male,27,3,"The visit was okay, nothing special but nothing bad either."
+P00392,2025-02-19,Orthopedics,Dr. Singh,50,Female,50,3,"Average waiting time, the consultation was fairly standard."
+P00031,2025-02-21,Neurology,Dr. Verma,75,Female,2,3,The service was acceptable but could be improved in some areas.
+P00374,2025-02-21,Cardiology,Dr. Kapoor,22,Other,30,3,"Reasonable experience overall, no major complaints or praises."
+P00450,2025-02-21,General Medicine,Dr. Reddy,13,Male,2,5,The facility was clean and the process was smooth and efficient.
+P00103,2025-02-22,Gynecology,Dr. Menon,27,Female,2,4,The doctor was patient and answered all of my questions calmly.
+P00180,2025-02-23,Pediatrics,Dr. Nair,83,Female,32,4,"Wonderful experience, everyone was professional and caring."
+P00086,2025-02-25,General Medicine,Dr. Gupta,71,Female,37,3,"Average waiting time, the consultation was fairly standard."
+P00345,2025-02-25,ENT,Dr. Pillai,31,Female,19,4,Very short wait time and the staff was friendly throughout.
+P00399,2025-02-25,Gynecology,Dr. Desai,47,Male,16,5,I was seen quickly and the whole visit felt well organized.
+P00499,2025-02-25,Orthopedics,Dr. Singh,71,Female,24,4,The facility was clean and the process was smooth and efficient.
+P00351,2025-02-26,Orthopedics,Dr. Rao,40,Other,26,1,Poor communication from the front desk about my reports.
+P00268,2025-03-01,Pediatrics,Dr. Nair,72,Female,45,4,"Wonderful experience, everyone was professional and caring."
+P00385,2025-03-02,Pediatrics,Dr. Nair,3,Male,2,5,"Wonderful experience, everyone was professional and caring."
+P00134,2025-03-04,Neurology,Dr. Chatterjee,51,Female,39,2,The doctor seemed rushed and did not answer my questions properly.
+P00597,2025-03-04,Orthopedics,Dr. Rao,47,Other,26,5,The doctor was extremely attentive and explained everything clearly.
+P00233,2025-03-05,ENT,Dr. Pillai,18,Other,31,3,The service was acceptable but could be improved in some areas.
+P00187,2025-03-06,ENT,Dr. Pillai,15,Female,25,4,I felt genuinely heard by my doctor. Great experience overall.
+P00192,2025-03-06,Pediatrics,Dr. Sharma,59,Male,38,3,"The visit was okay, nothing special but nothing bad either."
+P00139,2025-03-07,ENT,Dr. Joshi,61,Female,31,1,"Disappointing experience, the follow up instructions were unclear."
+P00373,2025-03-08,Orthopedics,Dr. Singh,26,Other,20,4,"Amazing service, the reception staff were polite and helpful."
+P00189,2025-03-11,Orthopedics,Dr. Rao,68,Other,2,5,Quick diagnosis and the treatment plan was explained in detail.
+P00032,2025-03-12,Orthopedics,Dr. Singh,77,Male,27,3,"Average waiting time, the consultation was fairly standard."
+P00341,2025-03-12,Pediatrics,Dr. Sharma,68,Other,49,1,The staff was rude and unhelpful during my visit.
+P00107,2025-03-13,Emergency,Dr. Khan,36,Female,13,3,"The visit was okay, nothing special but nothing bad either."
+P00022,2025-03-14,Dermatology,Dr. Iyer,81,Male,31,2,"I waited over an hour past my appointment time, very frustrating."
+P00598,2025-03-14,Emergency,Dr. Khan,39,Male,2,4,"Wonderful experience, everyone was professional and caring."
+P00008,2025-03-15,Dermatology,Dr. Bose,78,Other,48,1,The staff was rude and unhelpful during my visit.
+P00347,2025-03-16,Pediatrics,Dr. Nair,3,Other,38,2,"I waited over an hour past my appointment time, very frustrating."
+P00120,2025-03-17,Emergency,Dr. Khan,57,Female,39,5,The facility was clean and the process was smooth and efficient.
+P00225,2025-03-17,Emergency,Dr. Das,50,Other,9,4,I was seen quickly and the whole visit felt well organized.
+P00394,2025-03-17,Pediatrics,Dr. Nair,5,Female,47,1,Billing was confusing and nobody could explain the charges clearly.
+P00279,2025-03-18,Cardiology,Dr. Mehta,86,Male,29,4,I felt genuinely heard by my doctor. Great experience overall.
+P00459,2025-03-18,Gynecology,Dr. Desai,63,Female,30,2,The staff was rude and unhelpful during my visit.
+P00480,2025-03-18,Gynecology,Dr. Desai,24,Male,18,5,Very short wait time and the staff was friendly throughout.
+P00290,2025-03-19,ENT,Dr. Joshi,44,Other,10,5,I was seen quickly and the whole visit felt well organized.
+P00288,2025-03-20,Pediatrics,Dr. Nair,39,Male,20,5,I was seen quickly and the whole visit felt well organized.
+P00196,2025-03-22,Orthopedics,Dr. Rao,56,Other,36,5,"Excellent care, the nurses checked on me regularly and were kind."
+P00460,2025-03-22,ENT,Dr. Joshi,59,Female,67,3,"It was an ordinary visit, similar to other clinics I have been to."
+P00197,2025-03-23,Neurology,Dr. Verma,42,Other,23,5,"Excellent care, the nurses checked on me regularly and were kind."
+P00533,2025-03-23,Dermatology,Dr. Bose,78,Male,22,5,"Wonderful experience, everyone was professional and caring."
+P00561,2025-03-23,ENT,Dr. Joshi,21,Female,29,3,"The doctor was fine, though the appointment felt a bit rushed."
+P00574,2025-03-23,Dermatology,Dr. Bose,55,Other,48,2,The appointment got delayed with no updates given to patients.
+P00063,2025-03-24,Neurology,Dr. Chatterjee,18,Male,30,5,Very short wait time and the staff was friendly throughout.
+P00434,2025-03-24,Neurology,Dr. Verma,63,Female,64,3,"Average waiting time, the consultation was fairly standard."
+P00183,2025-03-25,Dermatology,Dr. Bose,48,Male,62,3,"Reasonable experience overall, no major complaints or praises."
+P00372,2025-03-28,ENT,Dr. Pillai,75,Other,30,3,"The staff were courteous, the process took the usual amount of time."
+P00247,2025-03-30,ENT,Dr. Pillai,52,Other,63,1,The staff was rude and unhelpful during my visit.
+P00408,2025-03-31,Neurology,Dr. Verma,50,Other,26,3,"The doctor was fine, though the appointment felt a bit rushed."
+P00161,2025-04-01,Gynecology,Dr. Menon,56,Male,28,3,"It was an ordinary visit, similar to other clinics I have been to."
+P00013,2025-04-04,Emergency,Dr. Das,7,Male,33,3,The service was acceptable but could be improved in some areas.
+P00462,2025-04-04,Cardiology,Dr. Mehta,78,Other,24,4,"Wonderful experience, everyone was professional and caring."
+P00056,2025-04-06,General Medicine,Dr. Reddy,31,Other,31,3,"The staff were courteous, the process took the usual amount of time."
+P00336,2025-04-06,Pediatrics,Dr. Nair,84,Female,40,3,"The doctor was fine, though the appointment felt a bit rushed."
+P00364,2025-04-08,Gynecology,Dr. Desai,65,Male,30,3,"It was an ordinary visit, similar to other clinics I have been to."
+P00489,2025-04-09,Emergency,Dr. Khan,22,Other,7,3,"Reasonable experience overall, no major complaints or praises."
+P00594,2025-04-09,Neurology,Dr. Verma,67,Other,28,1,Poor communication from the front desk about my reports.
+P00274,2025-04-11,Gynecology,Dr. Menon,61,Female,25,5,"Amazing service, the reception staff were polite and helpful."
+P00085,2025-04-13,Emergency,Dr. Das,25,Female,29,1,"Disappointing experience, the follow up instructions were unclear."
+P00240,2025-04-13,Dermatology,Dr. Iyer,53,Female,22,4,Very short wait time and the staff was friendly throughout.
+P00371,2025-04-15,Orthopedics,Dr. Rao,18,Male,56,4,"Excellent care, the nurses checked on me regularly and were kind."
+P00044,2025-04-16,Dermatology,Dr. Iyer,46,Other,57,3,"It was an ordinary visit, similar to other clinics I have been to."
+P00295,2025-04-16,Emergency,Dr. Das,4,Male,23,5,"Amazing service, the reception staff were polite and helpful."
+P00511,2025-04-16,Cardiology,Dr. Kapoor,67,Other,41,3,The service was acceptable but could be improved in some areas.
+P00564,2025-04-16,Pediatrics,Dr. Nair,13,Male,6,4,The doctor was patient and answered all of my questions calmly.
+P00038,2025-04-17,Emergency,Dr. Das,18,Female,8,3,"The visit was okay, nothing special but nothing bad either."
+P00490,2025-04-17,Dermatology,Dr. Bose,27,Other,23,4,Quick diagnosis and the treatment plan was explained in detail.
+P00310,2025-04-18,Cardiology,Dr. Kapoor,38,Female,33,4,Very short wait time and the staff was friendly throughout.
+P00367,2025-04-19,Orthopedics,Dr. Singh,22,Female,13,5,I felt genuinely heard by my doctor. Great experience overall.
+P00410,2025-04-19,Pediatrics,Dr. Sharma,73,Male,14,5,"Wonderful experience, everyone was professional and caring."
+P00600,2025-04-19,Emergency,Dr. Das,82,Other,48,2,The room was not very clean and the wait was uncomfortable.
+P00244,2025-04-20,Cardiology,Dr. Kapoor,43,Female,50,2,"Disappointing experience, the follow up instructions were unclear."
+P00595,2025-04-20,Cardiology,Dr. Mehta,63,Male,43,5,The doctor was patient and answered all of my questions calmly.
+P00046,2025-04-21,General Medicine,Dr. Gupta,49,Male,31,4,I felt genuinely heard by my doctor. Great experience overall.
+P00239,2025-04-22,General Medicine,Dr. Gupta,79,Other,18,4,"Wonderful experience, everyone was professional and caring."
+P00186,2025-04-24,Emergency,Dr. Das,37,Male,56,1,"I waited over an hour past my appointment time, very frustrating."
+P00018,2025-04-25,Gynecology,Dr. Desai,47,Female,21,3,"Average waiting time, the consultation was fairly standard."
+P00042,2025-04-25,Emergency,Dr. Khan,10,Other,19,4,"Wonderful experience, everyone was professional and caring."
+P00456,2025-04-26,Gynecology,Dr. Menon,53,Female,4,2,Billing was confusing and nobody could explain the charges clearly.
+P00088,2025-04-27,General Medicine,Dr. Reddy,9,Female,31,3,The service was acceptable but could be improved in some areas.
+P00324,2025-04-27,Gynecology,Dr. Desai,35,Other,46,3,"The doctor was fine, though the appointment felt a bit rushed."
+P00464,2025-04-27,Neurology,Dr. Chatterjee,13,Other,16,3,"The doctor was fine, though the appointment felt a bit rushed."
+P00143,2025-04-28,ENT,Dr. Joshi,84,Other,41,5,Quick diagnosis and the treatment plan was explained in detail.
+P00149,2025-04-28,Neurology,Dr. Chatterjee,36,Other,30,3,"The staff were courteous, the process took the usual amount of time."
+P00451,2025-04-29,Neurology,Dr. Chatterjee,13,Male,36,3,"The doctor was fine, though the appointment felt a bit rushed."
+P00473,2025-04-29,Emergency,Dr. Das,46,Other,8,5,Quick diagnosis and the treatment plan was explained in detail.
+P00530,2025-05-02,ENT,Dr. Joshi,30,Female,24,4,"Excellent care, the nurses checked on me regularly and were kind."
+P00546,2025-05-03,Pediatrics,Dr. Sharma,11,Other,39,4,The doctor was patient and answered all of my questions calmly.
+P00406,2025-05-04,Emergency,Dr. Khan,58,Male,43,4,"Excellent care, the nurses checked on me regularly and were kind."
+P00581,2025-05-05,ENT,Dr. Joshi,32,Female,30,4,The doctor was extremely attentive and explained everything clearly.
+P00335,2025-05-08,Gynecology,Dr. Desai,21,Female,2,5,"Excellent care, the nurses checked on me regularly and were kind."
+P00209,2025-05-09,ENT,Dr. Joshi,41,Other,43,3,"Average waiting time, the consultation was fairly standard."
+P00200,2025-05-10,Gynecology,Dr. Desai,9,Male,2,5,"Amazing service, the reception staff were polite and helpful."
+P00067,2025-05-11,Pediatrics,Dr. Nair,80,Other,42,3,"The visit was okay, nothing special but nothing bad either."
+P00210,2025-05-13,Emergency,Dr. Khan,56,Other,35,4,The doctor was extremely attentive and explained everything clearly.
+P00436,2025-05-13,Gynecology,Dr. Desai,79,Female,53,3,"It was an ordinary visit, similar to other clinics I have been to."
+P00137,2025-05-14,General Medicine,Dr. Gupta,70,Female,30,4,"Excellent care, the nurses checked on me regularly and were kind."
+P00523,2025-05-14,Orthopedics,Dr. Rao,78,Other,42,5,Quick diagnosis and the treatment plan was explained in detail.
+P00294,2025-05-16,General Medicine,Dr. Gupta,12,Male,28,3,The service was acceptable but could be improved in some areas.
+P00346,2025-05-16,Neurology,Dr. Chatterjee,50,Other,35,3,The service was acceptable but could be improved in some areas.
+P00318,2025-05-18,General Medicine,Dr. Gupta,41,Male,20,3,"The visit was okay, nothing special but nothing bad either."
+P00068,2025-05-19,Orthopedics,Dr. Rao,60,Male,30,2,I did not feel my concerns were taken seriously by the doctor.
+P00329,2025-05-19,General Medicine,Dr. Gupta,53,Male,58,1,Poor communication from the front desk about my reports.
+P00568,2025-05-19,Emergency,Dr. Das,90,Other,54,2,The appointment got delayed with no updates given to patients.
+P00184,2025-05-21,Neurology,Dr. Verma,5,Female,34,4,The doctor was patient and answered all of my questions calmly.
+P00445,2025-05-21,Emergency,Dr. Das,54,Male,7,3,"The staff were courteous, the process took the usual amount of time."
+P00278,2025-05-24,Neurology,Dr. Verma,70,Female,14,3,The service was acceptable but could be improved in some areas.
+P00172,2025-05-25,Neurology,Dr. Verma,45,Female,16,4,Quick diagnosis and the treatment plan was explained in detail.
+P00319,2025-05-25,Pediatrics,Dr. Nair,66,Female,20,5,"Excellent care, the nurses checked on me regularly and were kind."
+P00363,2025-05-26,Gynecology,Dr. Desai,36,Male,38,5,Quick diagnosis and the treatment plan was explained in detail.
+P00532,2025-05-29,Cardiology,Dr. Mehta,61,Other,5,5,Very short wait time and the staff was friendly throughout.
+P00560,2025-05-29,General Medicine,Dr. Reddy,22,Other,12,5,"Amazing service, the reception staff were polite and helpful."
+P00163,2025-06-01,Neurology,Dr. Chatterjee,31,Male,34,3,"The staff were courteous, the process took the usual amount of time."
+P00369,2025-06-01,Dermatology,Dr. Bose,12,Other,28,3,"Reasonable experience overall, no major complaints or praises."
+P00089,2025-06-02,Cardiology,Dr. Mehta,73,Female,37,3,"It was an ordinary visit, similar to other clinics I have been to."
+P00267,2025-06-02,ENT,Dr. Pillai,39,Female,35,2,The staff was rude and unhelpful during my visit.
+P00458,2025-06-02,Neurology,Dr. Chatterjee,72,Other,8,2,Poor communication from the front desk about my reports.
+P00253,2025-06-03,Emergency,Dr. Khan,22,Female,37,3,"Reasonable experience overall, no major complaints or praises."
+P00426,2025-06-03,General Medicine,Dr. Gupta,67,Male,26,5,I was seen quickly and the whole visit felt well organized.
+P00433,2025-06-04,ENT,Dr. Joshi,18,Male,3,4,The doctor was patient and answered all of my questions calmly.
+P00017,2025-06-06,Emergency,Dr. Khan,48,Male,2,5,The doctor was extremely attentive and explained everything clearly.
+P00201,2025-06-07,ENT,Dr. Joshi,87,Female,41,4,I was seen quickly and the whole visit felt well organized.
+P00587,2025-06-07,Cardiology,Dr. Kapoor,90,Other,30,2,"Disappointing experience, the follow up instructions were unclear."
+P00004,2025-06-09,Neurology,Dr. Chatterjee,28,Female,13,3,"It was an ordinary visit, similar to other clinics I have been to."
+P00037,2025-06-11,Neurology,Dr. Chatterjee,57,Other,22,4,"Wonderful experience, everyone was professional and caring."
+P00355,2025-06-11,Pediatrics,Dr. Nair,33,Male,45,1,"Disappointing experience, the follow up instructions were unclear."
+P00515,2025-06-11,Pediatrics,Dr. Sharma,47,Other,26,1,Long wait times and the facility felt disorganized.
+P00536,2025-06-11,Dermatology,Dr. Iyer,12,Female,26,5,"Amazing service, the reception staff were polite and helpful."
+P00586,2025-06-11,Orthopedics,Dr. Singh,64,Male,11,4,"Amazing service, the reception staff were polite and helpful."
+P00104,2025-06-12,Cardiology,Dr. Mehta,40,Other,17,1,I did not feel my concerns were taken seriously by the doctor.
+P00454,2025-06-13,Pediatrics,Dr. Sharma,14,Female,12,5,The doctor was patient and answered all of my questions calmly.
+P00498,2025-06-14,ENT,Dr. Joshi,24,Male,23,4,The facility was clean and the process was smooth and efficient.
+P00045,2025-06-16,Pediatrics,Dr. Sharma,23,Female,52,1,I did not feel my concerns were taken seriously by the doctor.
+P00313,2025-06-18,Neurology,Dr. Verma,32,Other,32,3,"It was an ordinary visit, similar to other clinics I have been to."
+P00028,2025-06-20,Orthopedics,Dr. Singh,53,Female,2,4,Quick diagnosis and the treatment plan was explained in detail.
+P00116,2025-06-20,Orthopedics,Dr. Rao,89,Female,50,5,The doctor was extremely attentive and explained everything clearly.
+P00320,2025-06-20,Emergency,Dr. Khan,63,Female,32,2,Long wait times and the facility felt disorganized.
+P00072,2025-06-21,General Medicine,Dr. Reddy,78,Other,44,4,Very short wait time and the staff was friendly throughout.
+P00520,2025-06-21,Pediatrics,Dr. Nair,88,Female,26,4,I was seen quickly and the whole visit felt well organized.
+P00328,2025-06-22,Neurology,Dr. Chatterjee,42,Other,37,3,The service was acceptable but could be improved in some areas.
+P00231,2025-06-24,Cardiology,Dr. Kapoor,68,Other,23,4,I felt genuinely heard by my doctor. Great experience overall.
+P00395,2025-06-24,Orthopedics,Dr. Rao,49,Male,25,5,Very short wait time and the staff was friendly throughout.
+P00285,2025-06-25,Cardiology,Dr. Mehta,11,Female,40,3,"The staff were courteous, the process took the usual amount of time."
+P00234,2025-06-27,ENT,Dr. Pillai,59,Other,40,3,"The doctor was fine, though the appointment felt a bit rushed."
+P00469,2025-06-27,Emergency,Dr. Khan,17,Male,12,5,"Wonderful experience, everyone was professional and caring."
+P00370,2025-06-28,General Medicine,Dr. Reddy,4,Female,42,4,"Wonderful experience, everyone was professional and caring."
+P00098,2025-06-29,General Medicine,Dr. Gupta,61,Other,50,3,"The doctor was fine, though the appointment felt a bit rushed."
+P00118,2025-06-29,Pediatrics,Dr. Sharma,11,Other,42,4,I was seen quickly and the whole visit felt well organized.
+P00504,2025-06-29,Gynecology,Dr. Desai,83,Other,2,1,Billing was confusing and nobody could explain the charges clearly.
+P00259,2025-07-02,Neurology,Dr. Verma,69,Female,4,3,"The visit was okay, nothing special but nothing bad either."
+P00282,2025-07-03,Cardiology,Dr. Kapoor,14,Male,29,3,"Average waiting time, the consultation was fairly standard."
+P00529,2025-07-03,ENT,Dr. Pillai,48,Other,17,3,"The doctor was fine, though the appointment felt a bit rushed."
+P00303,2025-07-04,Orthopedics,Dr. Singh,88,Other,51,5,I felt genuinely heard by my doctor. Great experience overall.
+P00430,2025-07-07,Pediatrics,Dr. Nair,88,Female,2,5,I felt genuinely heard by my doctor. Great experience overall.
+P00314,2025-07-08,Dermatology,Dr. Bose,24,Other,35,3,"It was an ordinary visit, similar to other clinics I have been to."
+P00552,2025-07-08,Neurology,Dr. Chatterjee,64,Female,38,2,Long wait times and the facility felt disorganized.
+P00563,2025-07-08,ENT,Dr. Joshi,3,Male,24,4,Very short wait time and the staff was friendly throughout.
+P00316,2025-07-11,Orthopedics,Dr. Singh,47,Female,43,2,The doctor seemed rushed and did not answer my questions properly.
+P00466,2025-07-12,General Medicine,Dr. Gupta,16,Female,47,2,The staff was rude and unhelpful during my visit.
+P00026,2025-07-14,Dermatology,Dr. Iyer,69,Female,10,3,"Average waiting time, the consultation was fairly standard."
+P00593,2025-07-14,Emergency,Dr. Das,68,Other,9,5,"Amazing service, the reception staff were polite and helpful."
+P00084,2025-07-16,Orthopedics,Dr. Singh,28,Other,39,3,"Reasonable experience overall, no major complaints or praises."
+P00175,2025-07-16,Neurology,Dr. Chatterjee,29,Male,35,4,"Wonderful experience, everyone was professional and caring."
+P00235,2025-07-16,General Medicine,Dr. Reddy,32,Female,17,5,The facility was clean and the process was smooth and efficient.
+P00246,2025-07-17,Neurology,Dr. Chatterjee,23,Other,49,3,"It was an ordinary visit, similar to other clinics I have been to."
+P00501,2025-07-18,General Medicine,Dr. Gupta,41,Female,8,3,The service was acceptable but could be improved in some areas.
+P00432,2025-07-19,Orthopedics,Dr. Rao,65,Male,40,5,Quick diagnosis and the treatment plan was explained in detail.
+P00535,2025-07-19,Emergency,Dr. Das,5,Other,4,5,The doctor was extremely attentive and explained everything clearly.
+P00446,2025-07-23,Orthopedics,Dr. Rao,78,Male,26,4,"Wonderful experience, everyone was professional and caring."
+P00204,2025-07-24,General Medicine,Dr. Reddy,16,Male,24,4,The doctor was patient and answered all of my questions calmly.
+P00545,2025-07-24,Dermatology,Dr. Bose,31,Other,28,2,The staff was rude and unhelpful during my visit.
+P00417,2025-07-25,Pediatrics,Dr. Sharma,8,Male,32,3,"Average waiting time, the consultation was fairly standard."
+P00217,2025-07-28,Gynecology,Dr. Menon,44,Other,46,2,Long wait times and the facility felt disorganized.
+P00527,2025-07-30,Cardiology,Dr. Kapoor,89,Female,22,5,I was seen quickly and the whole visit felt well organized.
+P00091,2025-08-01,Cardiology,Dr. Mehta,81,Male,27,1,"Disappointing experience, the follow up instructions were unclear."
+P00157,2025-08-05,Dermatology,Dr. Bose,18,Female,26,3,"It was an ordinary visit, similar to other clinics I have been to."
+P00238,2025-08-08,General Medicine,Dr. Reddy,26,Other,39,3,The service was acceptable but could be improved in some areas.
+P00421,2025-08-08,Cardiology,Dr. Mehta,29,Other,29,3,The service was acceptable but could be improved in some areas.
+P00155,2025-08-09,ENT,Dr. Pillai,66,Male,23,5,I was seen quickly and the whole visit felt well organized.
+P00136,2025-08-10,Emergency,Dr. Khan,30,Female,35,4,I was seen quickly and the whole visit felt well organized.
+P00519,2025-08-10,General Medicine,Dr. Gupta,58,Other,58,1,I did not feel my concerns were taken seriously by the doctor.
+P00342,2025-08-11,ENT,Dr. Pillai,12,Male,29,2,The doctor seemed rushed and did not answer my questions properly.
+P00578,2025-08-11,Cardiology,Dr. Kapoor,44,Female,4,3,"The staff were courteous, the process took the usual amount of time."
+P00280,2025-08-12,Pediatrics,Dr. Sharma,65,Female,12,5,I was seen quickly and the whole visit felt well organized.
+P00544,2025-08-12,Neurology,Dr. Chatterjee,74,Female,3,3,"Reasonable experience overall, no major complaints or praises."
+P00381,2025-08-13,Emergency,Dr. Khan,74,Female,10,4,"Excellent care, the nurses checked on me regularly and were kind."
+P00323,2025-08-14,Orthopedics,Dr. Singh,38,Male,25,3,"It was an ordinary visit, similar to other clinics I have been to."
+P00162,2025-08-15,General Medicine,Dr. Reddy,43,Male,47,1,The doctor seemed rushed and did not answer my questions properly.
+P00275,2025-08-15,ENT,Dr. Joshi,19,Male,25,5,Quick diagnosis and the treatment plan was explained in detail.
+P00596,2025-08-15,Cardiology,Dr. Kapoor,78,Other,39,2,The staff was rude and unhelpful during my visit.
+P00357,2025-08-18,Cardiology,Dr. Kapoor,42,Male,7,3,"The visit was okay, nothing special but nothing bad either."
+P00094,2025-08-19,ENT,Dr. Joshi,83,Male,23,4,"Excellent care, the nurses checked on me regularly and were kind."
+P00127,2025-08-20,Orthopedics,Dr. Singh,87,Other,21,5,"Wonderful experience, everyone was professional and caring."
+P00538,2025-08-20,Neurology,Dr. Chatterjee,78,Male,2,4,Quick diagnosis and the treatment plan was explained in detail.
+P00404,2025-08-21,Neurology,Dr. Chatterjee,71,Male,24,5,"Wonderful experience, everyone was professional and caring."
+P00286,2025-08-24,Orthopedics,Dr. Singh,28,Other,10,5,The doctor was patient and answered all of my questions calmly.
+P00542,2025-08-24,ENT,Dr. Joshi,41,Female,9,4,"Wonderful experience, everyone was professional and caring."
+P00119,2025-08-26,Gynecology,Dr. Desai,60,Other,27,2,The room was not very clean and the wait was uncomfortable.
+P00242,2025-08-26,Cardiology,Dr. Mehta,69,Other,29,4,The doctor was extremely attentive and explained everything clearly.
+P00007,2025-08-27,General Medicine,Dr. Gupta,13,Female,24,5,"Amazing service, the reception staff were polite and helpful."
+P00380,2025-08-27,Gynecology,Dr. Menon,21,Male,31,2,The staff was rude and unhelpful during my visit.
+P00264,2025-08-28,Emergency,Dr. Das,74,Female,38,3,"The staff were courteous, the process took the usual amount of time."
+P00248,2025-08-30,General Medicine,Dr. Reddy,58,Female,51,4,The facility was clean and the process was smooth and efficient.
+P00249,2025-08-30,General Medicine,Dr. Reddy,8,Other,37,3,The service was acceptable but could be improved in some areas.
+P00405,2025-08-30,Emergency,Dr. Das,61,Female,56,3,The service was acceptable but could be improved in some areas.
+P00398,2025-09-01,General Medicine,Dr. Reddy,13,Male,38,3,The service was acceptable but could be improved in some areas.
+P00477,2025-09-01,Emergency,Dr. Das,66,Other,22,5,Quick diagnosis and the treatment plan was explained in detail.
+P00262,2025-09-04,ENT,Dr. Joshi,27,Male,62,2,"I waited over an hour past my appointment time, very frustrating."
+P00272,2025-09-06,Orthopedics,Dr. Rao,90,Other,59,3,"It was an ordinary visit, similar to other clinics I have been to."
+P00517,2025-09-07,ENT,Dr. Joshi,6,Male,20,4,The doctor was extremely attentive and explained everything clearly.
+P00356,2025-09-08,Cardiology,Dr. Mehta,6,Female,14,4,"Excellent care, the nurses checked on me regularly and were kind."
+P00033,2025-09-10,ENT,Dr. Joshi,75,Other,34,3,The service was acceptable but could be improved in some areas.
+P00219,2025-09-11,General Medicine,Dr. Reddy,19,Male,62,3,"It was an ordinary visit, similar to other clinics I have been to."
+P00330,2025-09-11,Pediatrics,Dr. Nair,87,Female,26,3,The service was acceptable but could be improved in some areas.
+P00566,2025-09-11,General Medicine,Dr. Gupta,37,Female,36,3,"Average waiting time, the consultation was fairly standard."
+P00438,2025-09-12,Cardiology,Dr. Mehta,29,Other,22,4,The facility was clean and the process was smooth and efficient.
+P00027,2025-09-13,General Medicine,Dr. Reddy,10,Female,38,1,"Disappointing experience, the follow up instructions were unclear."
+P00097,2025-09-14,ENT,Dr. Pillai,4,Male,30,4,I was seen quickly and the whole visit felt well organized.
+P00212,2025-09-14,General Medicine,Dr. Gupta,26,Other,49,4,The facility was clean and the process was smooth and efficient.
+P00540,2025-09-14,Emergency,Dr. Das,89,Female,21,5,I was seen quickly and the whole visit felt well organized.
+P00040,2025-09-15,General Medicine,Dr. Reddy,7,Male,41,3,"The staff were courteous, the process took the usual amount of time."
+P00145,2025-09-19,ENT,Dr. Pillai,48,Male,21,1,The doctor seemed rushed and did not answer my questions properly.
+P00269,2025-09-19,ENT,Dr. Joshi,27,Female,7,4,Very short wait time and the staff was friendly throughout.
+P00277,2025-09-21,Emergency,Dr. Das,63,Other,17,3,"The staff were courteous, the process took the usual amount of time."
+P00420,2025-09-22,Neurology,Dr. Verma,89,Male,40,3,"It was an ordinary visit, similar to other clinics I have been to."
+P00518,2025-09-22,Cardiology,Dr. Mehta,24,Other,24,4,I was seen quickly and the whole visit felt well organized.
+P00506,2025-09-24,Dermatology,Dr. Iyer,70,Other,2,5,"Excellent care, the nurses checked on me regularly and were kind."
+P00034,2025-09-25,Emergency,Dr. Das,27,Other,29,5,I felt genuinely heard by my doctor. Great experience overall.
+P00326,2025-09-27,Cardiology,Dr. Kapoor,45,Male,27,3,"The visit was okay, nothing special but nothing bad either."
+P00403,2025-09-27,Gynecology,Dr. Menon,29,Female,20,4,Very short wait time and the staff was friendly throughout.
+P00505,2025-09-27,Emergency,Dr. Khan,81,Male,23,5,The doctor was extremely attentive and explained everything clearly.
+P00230,2025-09-29,Cardiology,Dr. Kapoor,84,Other,44,3,"Reasonable experience overall, no major complaints or praises."
+P00368,2025-09-29,General Medicine,Dr. Reddy,16,Male,31,1,Billing was confusing and nobody could explain the charges clearly.
+P00015,2025-10-01,Cardiology,Dr. Mehta,83,Female,40,3,"Reasonable experience overall, no major complaints or praises."
+P00150,2025-10-01,Emergency,Dr. Khan,4,Male,43,3,"The staff were courteous, the process took the usual amount of time."
+P00475,2025-10-01,Cardiology,Dr. Mehta,21,Female,24,1,Billing was confusing and nobody could explain the charges clearly.
+P00452,2025-10-02,Neurology,Dr. Chatterjee,12,Female,28,4,"Excellent care, the nurses checked on me regularly and were kind."
+P00353,2025-10-03,Neurology,Dr. Verma,16,Male,19,4,The facility was clean and the process was smooth and efficient.
+P00009,2025-10-04,Gynecology,Dr. Menon,82,Other,6,4,The doctor was extremely attentive and explained everything clearly.
+P00039,2025-10-06,Emergency,Dr. Khan,37,Other,31,3,"The staff were courteous, the process took the usual amount of time."
+P00096,2025-10-06,General Medicine,Dr. Reddy,65,Other,2,4,Very short wait time and the staff was friendly throughout.
+P00066,2025-10-07,Gynecology,Dr. Desai,56,Female,42,2,Long wait times and the facility felt disorganized.
+P00245,2025-10-07,Pediatrics,Dr. Nair,25,Male,16,4,"Excellent care, the nurses checked on me regularly and were kind."
+P00291,2025-10-07,Neurology,Dr. Verma,58,Female,30,3,"Average waiting time, the consultation was fairly standard."
+P00470,2025-10-08,ENT,Dr. Joshi,51,Female,41,4,The doctor was patient and answered all of my questions calmly.
+P00001,2025-10-09,Orthopedics,Dr. Singh,32,Male,32,4,"Wonderful experience, everyone was professional and caring."
+P00423,2025-10-09,General Medicine,Dr. Reddy,55,Female,37,2,Billing was confusing and nobody could explain the charges clearly.
+P00590,2025-10-09,Neurology,Dr. Chatterjee,77,Other,23,3,The service was acceptable but could be improved in some areas.
+P00023,2025-10-13,Orthopedics,Dr. Singh,86,Female,29,5,I was seen quickly and the whole visit felt well organized.
+P00481,2025-10-13,Cardiology,Dr. Kapoor,72,Female,41,3,"The doctor was fine, though the appointment felt a bit rushed."
+P00133,2025-10-14,Gynecology,Dr. Menon,5,Other,16,4,"Amazing service, the reception staff were polite and helpful."
+P00287,2025-10-15,Cardiology,Dr. Mehta,70,Other,22,4,The doctor was extremely attentive and explained everything clearly.
+P00577,2025-10-16,Pediatrics,Dr. Sharma,35,Male,22,3,"Average waiting time, the consultation was fairly standard."
+P00170,2025-10-17,Neurology,Dr. Chatterjee,50,Female,33,4,I was seen quickly and the whole visit felt well organized.
+P00273,2025-10-17,Dermatology,Dr. Bose,49,Female,14,3,The service was acceptable but could be improved in some areas.
+P00181,2025-10-19,Emergency,Dr. Khan,11,Male,23,3,"It was an ordinary visit, similar to other clinics I have been to."
+P00559,2025-10-19,Emergency,Dr. Khan,46,Female,19,5,Very short wait time and the staff was friendly throughout.
+P00123,2025-10-21,Cardiology,Dr. Kapoor,30,Other,31,1,Billing was confusing and nobody could explain the charges clearly.
+P00257,2025-10-21,Gynecology,Dr. Desai,53,Male,31,5,Quick diagnosis and the treatment plan was explained in detail.
+P00571,2025-10-21,Pediatrics,Dr. Nair,61,Other,61,5,The doctor was patient and answered all of my questions calmly.
+P00115,2025-10-22,Orthopedics,Dr. Singh,30,Other,63,3,"Reasonable experience overall, no major complaints or praises."
+P00543,2025-10-22,General Medicine,Dr. Gupta,12,Female,15,2,Poor communication from the front desk about my reports.
+P00093,2025-10-23,Cardiology,Dr. Mehta,37,Other,31,1,Billing was confusing and nobody could explain the charges clearly.
+P00100,2025-10-23,ENT,Dr. Pillai,85,Female,39,4,"Wonderful experience, everyone was professional and caring."
+P00160,2025-10-24,ENT,Dr. Pillai,15,Female,29,1,Long wait times and the facility felt disorganized.
+P00472,2025-10-25,Dermatology,Dr. Iyer,88,Female,24,4,"Excellent care, the nurses checked on me regularly and were kind."
+P00507,2025-10-25,ENT,Dr. Joshi,18,Female,21,4,The doctor was extremely attentive and explained everything clearly.
+P00572,2025-10-27,Cardiology,Dr. Kapoor,77,Male,29,5,"Wonderful experience, everyone was professional and caring."
+P00250,2025-10-30,General Medicine,Dr. Gupta,48,Other,36,2,Poor communication from the front desk about my reports.
+P00292,2025-10-30,ENT,Dr. Joshi,32,Other,46,1,Billing was confusing and nobody could explain the charges clearly.
+P00447,2025-10-30,Neurology,Dr. Chatterjee,21,Male,2,5,The doctor was patient and answered all of my questions calmly.
+P00591,2025-10-30,Pediatrics,Dr. Nair,34,Other,27,3,"It was an ordinary visit, similar to other clinics I have been to."
+P00030,2025-10-31,Pediatrics,Dr. Sharma,28,Male,16,4,"Wonderful experience, everyone was professional and caring."
+P00229,2025-11-03,Neurology,Dr. Chatterjee,61,Male,12,5,I was seen quickly and the whole visit felt well organized.
+P00298,2025-11-03,General Medicine,Dr. Reddy,62,Male,39,3,"Average waiting time, the consultation was fairly standard."
+P00035,2025-11-04,ENT,Dr. Joshi,59,Female,59,1,The appointment got delayed with no updates given to patients.
+P00054,2025-11-05,ENT,Dr. Joshi,52,Other,9,5,The facility was clean and the process was smooth and efficient.
+P00074,2025-11-05,Dermatology,Dr. Iyer,88,Other,2,4,I was seen quickly and the whole visit felt well organized.
+P00344,2025-11-05,General Medicine,Dr. Gupta,27,Other,34,3,"Average waiting time, the consultation was fairly standard."
+P00121,2025-11-06,General Medicine,Dr. Reddy,26,Female,32,3,"The doctor was fine, though the appointment felt a bit rushed."
+P00265,2025-11-06,Neurology,Dr. Verma,19,Other,12,3,The service was acceptable but could be improved in some areas.
+P00570,2025-11-07,General Medicine,Dr. Gupta,2,Male,34,3,"The staff were courteous, the process took the usual amount of time."
+P00211,2025-11-08,Emergency,Dr. Khan,22,Male,17,3,The service was acceptable but could be improved in some areas.
+P00047,2025-11-09,Gynecology,Dr. Menon,30,Male,37,3,"The staff were courteous, the process took the usual amount of time."
+P00095,2025-11-11,Cardiology,Dr. Mehta,77,Other,43,3,"It was an ordinary visit, similar to other clinics I have been to."
+P00362,2025-11-11,Cardiology,Dr. Kapoor,14,Male,22,5,I felt genuinely heard by my doctor. Great experience overall.
+P00401,2025-11-12,Gynecology,Dr. Desai,51,Female,5,2,"Disappointing experience, the follow up instructions were unclear."
+P00124,2025-11-13,Orthopedics,Dr. Singh,57,Male,18,4,"Excellent care, the nurses checked on me regularly and were kind."
+P00178,2025-11-13,Emergency,Dr. Khan,61,Male,2,5,I was seen quickly and the whole visit felt well organized.
+P00208,2025-11-13,Orthopedics,Dr. Singh,51,Other,23,5,"Wonderful experience, everyone was professional and caring."
+P00383,2025-11-13,Dermatology,Dr. Bose,23,Female,32,3,"The visit was okay, nothing special but nothing bad either."
+P00166,2025-11-14,Neurology,Dr. Verma,60,Female,32,2,Long wait times and the facility felt disorganized.
+P00349,2025-11-14,General Medicine,Dr. Gupta,11,Other,63,2,Long wait times and the facility felt disorganized.
+P00311,2025-11-16,Pediatrics,Dr. Nair,44,Female,31,3,"The visit was okay, nothing special but nothing bad either."
+P00340,2025-11-17,Orthopedics,Dr. Singh,48,Female,11,3,"The staff were courteous, the process took the usual amount of time."
+P00050,2025-11-18,ENT,Dr. Pillai,56,Other,62,5,Very short wait time and the staff was friendly throughout.
+P00101,2025-11-19,Gynecology,Dr. Desai,33,Female,47,3,"The staff were courteous, the process took the usual amount of time."
+P00343,2025-11-19,Neurology,Dr. Chatterjee,18,Male,26,3,The service was acceptable but could be improved in some areas.
+P00193,2025-11-20,Dermatology,Dr. Iyer,40,Other,5,4,The doctor was extremely attentive and explained everything clearly.
+P00502,2025-11-20,Pediatrics,Dr. Nair,55,Male,34,1,The staff was rude and unhelpful during my visit.
+P00550,2025-11-20,Orthopedics,Dr. Rao,89,Male,27,2,The staff was rude and unhelpful during my visit.
+P00114,2025-11-21,Emergency,Dr. Das,81,Other,31,4,The doctor was patient and answered all of my questions calmly.
+P00236,2025-11-21,Dermatology,Dr. Bose,62,Female,24,5,The facility was clean and the process was smooth and efficient.
+P00110,2025-11-22,ENT,Dr. Joshi,61,Other,26,5,Quick diagnosis and the treatment plan was explained in detail.
+P00366,2025-11-22,ENT,Dr. Pillai,58,Female,39,1,The staff was rude and unhelpful during my visit.
+P00312,2025-11-23,Gynecology,Dr. Menon,9,Female,10,1,The doctor seemed rushed and did not answer my questions properly.
+P00205,2025-11-24,Gynecology,Dr. Desai,86,Female,23,3,"The doctor was fine, though the appointment felt a bit rushed."
+P00301,2025-11-25,Pediatrics,Dr. Nair,78,Other,31,5,"Amazing service, the reception staff were polite and helpful."
+P00487,2025-11-25,Dermatology,Dr. Iyer,49,Male,13,3,The service was acceptable but could be improved in some areas.
+P00055,2025-11-26,Dermatology,Dr. Bose,60,Female,18,4,"Excellent care, the nurses checked on me regularly and were kind."
+P00138,2025-11-28,Neurology,Dr. Verma,3,Male,21,3,"Average waiting time, the consultation was fairly standard."
+P00079,2025-11-29,Cardiology,Dr. Kapoor,24,Female,34,3,The service was acceptable but could be improved in some areas.
+P00153,2025-11-29,Neurology,Dr. Chatterjee,73,Other,32,1,The appointment got delayed with no updates given to patients.
+P00302,2025-11-30,Gynecology,Dr. Desai,49,Female,40,5,Quick diagnosis and the treatment plan was explained in detail.
+P00069,2025-12-01,Dermatology,Dr. Bose,44,Female,21,5,Very short wait time and the staff was friendly throughout.
+P00220,2025-12-02,Dermatology,Dr. Iyer,74,Other,39,3,"The staff were courteous, the process took the usual amount of time."
+P00228,2025-12-02,Pediatrics,Dr. Sharma,79,Female,29,2,The appointment got delayed with no updates given to patients.
+P00171,2025-12-04,Neurology,Dr. Verma,13,Other,22,4,I was seen quickly and the whole visit felt well organized.
+P00276,2025-12-04,Pediatrics,Dr. Sharma,30,Female,62,2,The staff was rude and unhelpful during my visit.
+P00052,2025-12-05,ENT,Dr. Joshi,80,Female,24,5,Very short wait time and the staff was friendly throughout.
+P00500,2025-12-05,Dermatology,Dr. Bose,46,Male,23,4,I felt genuinely heard by my doctor. Great experience overall.
+P00390,2025-12-06,Gynecology,Dr. Desai,10,Male,52,1,Long wait times and the facility felt disorganized.
+P00397,2025-12-06,Cardiology,Dr. Mehta,27,Male,11,5,"Wonderful experience, everyone was professional and caring."
+P00485,2025-12-06,Dermatology,Dr. Iyer,43,Female,18,4,The doctor was patient and answered all of my questions calmly.
+P00191,2025-12-07,Dermatology,Dr. Iyer,18,Male,19,5,The doctor was patient and answered all of my questions calmly.
+P00113,2025-12-13,Gynecology,Dr. Menon,80,Other,23,3,"Reasonable experience overall, no major complaints or praises."
+P00457,2025-12-13,Cardiology,Dr. Mehta,67,Other,20,5,I felt genuinely heard by my doctor. Great experience overall.
+P00531,2025-12-13,Dermatology,Dr. Bose,71,Other,20,3,"Reasonable experience overall, no major complaints or praises."
+P00144,2025-12-14,Dermatology,Dr. Bose,59,Female,14,5,Very short wait time and the staff was friendly throughout.
+P00339,2025-12-18,Cardiology,Dr. Mehta,16,Female,22,3,"The visit was okay, nothing special but nothing bad either."
+P00428,2025-12-18,Cardiology,Dr. Mehta,29,Other,27,3,"The staff were courteous, the process took the usual amount of time."
+P00005,2025-12-19,Orthopedics,Dr. Rao,78,Female,36,3,"It was an ordinary visit, similar to other clinics I have been to."
+P00256,2025-12-19,Cardiology,Dr. Kapoor,90,Male,13,4,The doctor was extremely attentive and explained everything clearly.
+P00352,2025-12-22,Pediatrics,Dr. Nair,67,Other,3,4,The facility was clean and the process was smooth and efficient.
+P00569,2025-12-22,ENT,Dr. Pillai,62,Other,28,3,"It was an ordinary visit, similar to other clinics I have been to."
+P00070,2025-12-25,Cardiology,Dr. Mehta,29,Other,64,1,"I waited over an hour past my appointment time, very frustrating."
+P00048,2025-12-26,Orthopedics,Dr. Rao,83,Other,29,3,"The staff were courteous, the process took the usual amount of time."
+P00151,2025-12-26,General Medicine,Dr. Reddy,1,Male,41,3,"Average waiting time, the consultation was fairly standard."
+P00327,2025-12-26,Dermatology,Dr. Iyer,79,Other,9,4,I felt genuinely heard by my doctor. Great experience overall.
+P00083,2025-12-27,Emergency,Dr. Das,90,Female,26,2,The staff was rude and unhelpful during my visit.
+P00222,2025-12-28,Dermatology,Dr. Iyer,7,Male,15,3,The service was acceptable but could be improved in some areas.
+P00147,2025-12-29,Orthopedics,Dr. Rao,86,Female,44,5,I was seen quickly and the whole visit felt well organized.
+P00283,2025-12-29,Dermatology,Dr. Bose,35,Female,61,1,The staff was rude and unhelpful during my visit.
+P00307,2025-12-30,Orthopedics,Dr. Singh,22,Other,13,5,Quick diagnosis and the treatment plan was explained in detail.
+P00483,2026-01-02,General Medicine,Dr. Reddy,10,Other,23,3,"The visit was okay, nothing special but nothing bad either."
+P00117,2026-01-03,Cardiology,Dr. Kapoor,48,Female,39,3,"The staff were courteous, the process took the usual amount of time."
+P00455,2026-01-03,Pediatrics,Dr. Nair,79,Male,48,3,"Average waiting time, the consultation was fairly standard."
+P00476,2026-01-03,Emergency,Dr. Khan,58,Male,20,4,"Wonderful experience, everyone was professional and caring."
+P00509,2026-01-03,Pediatrics,Dr. Nair,6,Male,28,3,"Average waiting time, the consultation was fairly standard."
+P00306,2026-01-04,Emergency,Dr. Khan,90,Other,34,3,"The visit was okay, nothing special but nothing bad either."
+P00503,2026-01-04,ENT,Dr. Pillai,18,Other,24,5,"Amazing service, the reception staff were polite and helpful."
+P00006,2026-01-06,Orthopedics,Dr. Rao,74,Male,5,4,The doctor was extremely attentive and explained everything clearly.
+P00076,2026-01-06,Orthopedics,Dr. Rao,82,Female,26,4,Quick diagnosis and the treatment plan was explained in detail.
+P00206,2026-01-06,Pediatrics,Dr. Sharma,66,Male,9,3,"Average waiting time, the consultation was fairly standard."
+P00551,2026-01-06,Orthopedics,Dr. Rao,79,Female,32,3,The service was acceptable but could be improved in some areas.
+P00199,2026-01-08,Orthopedics,Dr. Rao,66,Other,12,3,The service was acceptable but could be improved in some areas.
+P00463,2026-01-08,Gynecology,Dr. Menon,7,Male,35,5,I was seen quickly and the whole visit felt well organized.
+P00592,2026-01-08,Pediatrics,Dr. Sharma,80,Male,28,3,"The visit was okay, nothing special but nothing bad either."
+P00528,2026-01-10,General Medicine,Dr. Reddy,79,Female,31,4,Quick diagnosis and the treatment plan was explained in detail.
+P00479,2026-01-12,Gynecology,Dr. Desai,76,Other,27,5,I felt genuinely heard by my doctor. Great experience overall.
+P00082,2026-01-13,Dermatology,Dr. Bose,61,Other,29,3,"It was an ordinary visit, similar to other clinics I have been to."
+P00075,2026-01-15,Neurology,Dr. Chatterjee,9,Other,26,3,"It was an ordinary visit, similar to other clinics I have been to."
+P00129,2026-01-16,General Medicine,Dr. Reddy,14,Other,28,5,"Wonderful experience, everyone was professional and caring."
+P00146,2026-01-17,ENT,Dr. Joshi,17,Other,12,2,"Disappointing experience, the follow up instructions were unclear."
+P00419,2026-01-17,Cardiology,Dr. Mehta,63,Other,2,5,"Wonderful experience, everyone was professional and caring."
+P00021,2026-01-18,General Medicine,Dr. Reddy,57,Other,17,1,"I waited over an hour past my appointment time, very frustrating."
+P00190,2026-01-18,Cardiology,Dr. Kapoor,33,Other,25,2,The doctor seemed rushed and did not answer my questions properly.
+P00251,2026-01-18,Pediatrics,Dr. Nair,54,Other,11,4,I felt genuinely heard by my doctor. Great experience overall.
+P00496,2026-01-18,Pediatrics,Dr. Nair,2,Other,29,4,"Excellent care, the nurses checked on me regularly and were kind."
+P00331,2026-01-20,General Medicine,Dr. Reddy,58,Male,7,2,"Disappointing experience, the follow up instructions were unclear."
+P00173,2026-01-21,Orthopedics,Dr. Rao,83,Female,36,4,"Wonderful experience, everyone was professional and caring."
+P00176,2026-01-21,Neurology,Dr. Verma,20,Male,38,1,The appointment got delayed with no updates given to patients.
+P00258,2026-01-22,ENT,Dr. Pillai,49,Male,2,4,"Wonderful experience, everyone was professional and caring."
+P00270,2026-01-22,Cardiology,Dr. Kapoor,87,Other,2,4,Very short wait time and the staff was friendly throughout.
+P00388,2026-01-23,Dermatology,Dr. Iyer,40,Other,20,4,"Excellent care, the nurses checked on me regularly and were kind."
+P00393,2026-01-23,ENT,Dr. Pillai,45,Other,8,4,I was seen quickly and the whole visit felt well organized.
+P00512,2026-01-23,Pediatrics,Dr. Nair,47,Other,3,5,Very short wait time and the staff was friendly throughout.
+P00158,2026-01-25,Pediatrics,Dr. Sharma,69,Other,35,2,"Disappointing experience, the follow up instructions were unclear."
+P00297,2026-01-25,Emergency,Dr. Khan,22,Male,26,2,Poor communication from the front desk about my reports.
+P00014,2026-01-26,Orthopedics,Dr. Rao,77,Female,35,3,The service was acceptable but could be improved in some areas.
+P00142,2026-01-26,Emergency,Dr. Das,77,Other,20,3,The service was acceptable but could be improved in some areas.
+P00402,2026-01-26,Pediatrics,Dr. Nair,48,Male,29,3,"The doctor was fine, though the appointment felt a bit rushed."
+P00495,2026-01-26,General Medicine,Dr. Reddy,51,Other,36,2,I did not feel my concerns were taken seriously by the doctor.
+P00554,2026-01-26,Dermatology,Dr. Bose,26,Male,42,5,"Excellent care, the nurses checked on me regularly and were kind."
+P00179,2026-01-27,Gynecology,Dr. Menon,65,Other,20,3,The service was acceptable but could be improved in some areas.
+P00378,2026-01-27,Emergency,Dr. Khan,46,Female,32,3,"It was an ordinary visit, similar to other clinics I have been to."
+P00411,2026-01-28,ENT,Dr. Pillai,84,Female,12,3,"It was an ordinary visit, similar to other clinics I have been to."
+P00437,2026-01-28,ENT,Dr. Pillai,1,Male,4,4,"Amazing service, the reception staff were polite and helpful."
+P00058,2026-01-29,ENT,Dr. Joshi,64,Female,25,3,"Reasonable experience overall, no major complaints or praises."
+P00289,2026-01-29,Emergency,Dr. Das,18,Other,25,4,The doctor was extremely attentive and explained everything clearly.
+P00521,2026-01-30,Dermatology,Dr. Bose,17,Male,46,4,Quick diagnosis and the treatment plan was explained in detail.
+P00317,2026-02-02,Gynecology,Dr. Menon,79,Female,16,4,I was seen quickly and the whole visit felt well organized.
+P00379,2026-02-02,Neurology,Dr. Chatterjee,35,Male,47,1,Billing was confusing and nobody could explain the charges clearly.
+P00293,2026-02-03,ENT,Dr. Joshi,41,Female,29,3,"The doctor was fine, though the appointment felt a bit rushed."
+P00493,2026-02-03,Neurology,Dr. Verma,87,Male,7,4,I was seen quickly and the whole visit felt well organized.
+P00226,2026-02-08,Pediatrics,Dr. Sharma,48,Female,33,3,"The doctor was fine, though the appointment felt a bit rushed."
+P00497,2026-02-08,Cardiology,Dr. Mehta,69,Other,40,4,"Amazing service, the reception staff were polite and helpful."
+P00237,2026-02-09,Orthopedics,Dr. Rao,45,Male,24,5,"Amazing service, the reception staff were polite and helpful."
+P00337,2026-02-10,Pediatrics,Dr. Sharma,81,Female,24,4,Very short wait time and the staff was friendly throughout.
+P00386,2026-02-10,Orthopedics,Dr. Rao,76,Male,10,3,"The doctor was fine, though the appointment felt a bit rushed."
+P00202,2026-02-12,Emergency,Dr. Das,41,Other,23,3,"The visit was okay, nothing special but nothing bad either."
+P00333,2026-02-12,Neurology,Dr. Verma,28,Female,35,3,"The doctor was fine, though the appointment felt a bit rushed."
+P00195,2026-02-14,Neurology,Dr. Chatterjee,57,Female,22,5,"Amazing service, the reception staff were polite and helpful."
+P00010,2026-02-15,Cardiology,Dr. Kapoor,35,Male,20,3,The service was acceptable but could be improved in some areas.
+P00224,2026-02-15,Neurology,Dr. Verma,7,Other,36,3,"The doctor was fine, though the appointment felt a bit rushed."
+P00441,2026-02-18,Dermatology,Dr. Iyer,3,Male,34,1,"I waited over an hour past my appointment time, very frustrating."
+P00024,2026-02-21,Dermatology,Dr. Bose,25,Male,35,2,I did not feel my concerns were taken seriously by the doctor.
+P00241,2026-02-21,Cardiology,Dr. Mehta,84,Female,18,5,"Amazing service, the reception staff were polite and helpful."
+P00539,2026-02-21,General Medicine,Dr. Gupta,65,Male,11,3,"The visit was okay, nothing special but nothing bad either."
+P00492,2026-02-22,Dermatology,Dr. Bose,50,Female,30,3,"It was an ordinary visit, similar to other clinics I have been to."
+P00053,2026-02-23,Emergency,Dr. Das,42,Female,21,3,"Reasonable experience overall, no major complaints or praises."
+P00092,2026-02-23,Pediatrics,Dr. Sharma,58,Other,34,3,"The doctor was fine, though the appointment felt a bit rushed."
+P00304,2026-02-23,General Medicine,Dr. Gupta,87,Female,32,1,Billing was confusing and nobody could explain the charges clearly.
+P00361,2026-02-24,Pediatrics,Dr. Sharma,4,Male,7,5,The doctor was extremely attentive and explained everything clearly.
+P00177,2026-02-25,Gynecology,Dr. Desai,47,Other,20,4,The doctor was patient and answered all of my questions calmly.
+P00377,2026-02-26,General Medicine,Dr. Reddy,71,Female,39,1,The staff was rude and unhelpful during my visit.
+P00558,2026-02-26,Neurology,Dr. Verma,16,Female,32,4,I was seen quickly and the whole visit felt well organized.
+P00575,2026-02-27,General Medicine,Dr. Reddy,25,Male,33,3,The service was acceptable but could be improved in some areas.
+P00102,2026-02-28,Cardiology,Dr. Kapoor,7,Male,45,3,The service was acceptable but could be improved in some areas.
+P00296,2026-02-28,Cardiology,Dr. Kapoor,50,Male,33,4,"Wonderful experience, everyone was professional and caring."
+P00125,2026-03-02,General Medicine,Dr. Reddy,23,Male,40,5,"Wonderful experience, everyone was professional and caring."
+P00484,2026-03-02,Emergency,Dr. Khan,70,Other,37,3,"The doctor was fine, though the appointment felt a bit rushed."
+P00003,2026-03-06,Emergency,Dr. Khan,29,Female,4,2,Poor communication from the front desk about my reports.
+P00132,2026-03-06,Gynecology,Dr. Menon,76,Other,35,4,Quick diagnosis and the treatment plan was explained in detail.
+P00431,2026-03-07,Dermatology,Dr. Bose,43,Female,27,4,The doctor was patient and answered all of my questions calmly.
+P00555,2026-03-08,Cardiology,Dr. Mehta,64,Male,57,2,Long wait times and the facility felt disorganized.
+P00305,2026-03-10,General Medicine,Dr. Gupta,49,Male,8,5,"Wonderful experience, everyone was professional and caring."
+P00059,2026-03-12,Cardiology,Dr. Mehta,29,Male,35,3,The service was acceptable but could be improved in some areas.
+P00525,2026-03-12,Neurology,Dr. Verma,18,Female,17,5,The facility was clean and the process was smooth and efficient.
+P00012,2026-03-15,Emergency,Dr. Das,75,Female,31,3,"Average waiting time, the consultation was fairly standard."
+P00043,2026-03-17,Neurology,Dr. Verma,17,Male,16,5,The doctor was extremely attentive and explained everything clearly.
+P00396,2026-03-18,Gynecology,Dr. Desai,84,Male,9,4,Quick diagnosis and the treatment plan was explained in detail.
+P00440,2026-03-21,Gynecology,Dr. Menon,88,Male,52,2,The room was not very clean and the wait was uncomfortable.
+P00584,2026-03-21,Orthopedics,Dr. Singh,42,Male,29,1,Billing was confusing and nobody could explain the charges clearly.
+P00365,2026-03-22,Orthopedics,Dr. Singh,85,Male,28,3,"The staff were courteous, the process took the usual amount of time."
+P00350,2026-03-24,Orthopedics,Dr. Rao,31,Male,8,3,"It was an ordinary visit, similar to other clinics I have been to."
+P00387,2026-03-24,Pediatrics,Dr. Sharma,82,Female,22,5,I was seen quickly and the whole visit felt well organized.
+P00573,2026-03-24,Dermatology,Dr. Bose,51,Male,40,3,"It was an ordinary visit, similar to other clinics I have been to."
+P00589,2026-03-25,Cardiology,Dr. Kapoor,72,Female,11,5,"Wonderful experience, everyone was professional and caring."
+P00062,2026-03-27,Dermatology,Dr. Bose,10,Other,15,3,"The doctor was fine, though the appointment felt a bit rushed."
+P00165,2026-03-27,Neurology,Dr. Verma,9,Female,16,3,"The visit was okay, nothing special but nothing bad either."
+P00300,2026-03-27,ENT,Dr. Pillai,43,Female,62,3,"The staff were courteous, the process took the usual amount of time."
+P00514,2026-03-27,Emergency,Dr. Khan,22,Male,15,1,Billing was confusing and nobody could explain the charges clearly.
+P00325,2026-03-28,Emergency,Dr. Khan,70,Male,34,5,I felt genuinely heard by my doctor. Great experience overall.
+P00415,2026-03-29,Orthopedics,Dr. Singh,28,Female,26,4,The doctor was extremely attentive and explained everything clearly.
+P00154,2026-03-30,Orthopedics,Dr. Rao,85,Female,30,3,"It was an ordinary visit, similar to other clinics I have been to."
+P00414,2026-03-30,Pediatrics,Dr. Nair,42,Female,54,3,The service was acceptable but could be improved in some areas.
+P00562,2026-04-01,ENT,Dr. Pillai,47,Other,40,3,"It was an ordinary visit, similar to other clinics I have been to."
+P00061,2026-04-02,Gynecology,Dr. Menon,21,Other,38,5,The facility was clean and the process was smooth and efficient.
+P00309,2026-04-02,Emergency,Dr. Khan,48,Female,5,5,"Excellent care, the nurses checked on me regularly and were kind."
+P00486,2026-04-02,Orthopedics,Dr. Rao,31,Other,63,3,The service was acceptable but could be improved in some areas.
+P00508,2026-04-02,Pediatrics,Dr. Sharma,21,Male,27,3,The service was acceptable but could be improved in some areas.
+P00391,2026-04-03,Orthopedics,Dr. Rao,2,Female,33,3,"The staff were courteous, the process took the usual amount of time."
+P00461,2026-04-03,Orthopedics,Dr. Rao,41,Male,52,2,I did not feel my concerns were taken seriously by the doctor.
+P00315,2026-04-06,Cardiology,Dr. Mehta,76,Female,10,3,"The staff were courteous, the process took the usual amount of time."
+P00078,2026-04-07,Orthopedics,Dr. Rao,32,Female,10,5,Quick diagnosis and the treatment plan was explained in detail.
+P00090,2026-04-07,Dermatology,Dr. Bose,57,Female,33,5,Quick diagnosis and the treatment plan was explained in detail.
+P00182,2026-04-07,Orthopedics,Dr. Singh,45,Male,60,2,I did not feel my concerns were taken seriously by the doctor.
+P00553,2026-04-07,ENT,Dr. Pillai,24,Other,41,2,The doctor seemed rushed and did not answer my questions properly.
+P00216,2026-04-10,ENT,Dr. Pillai,10,Other,21,2,The room was not very clean and the wait was uncomfortable.
+P00109,2026-04-12,Emergency,Dr. Das,42,Male,39,3,"The staff were courteous, the process took the usual amount of time."
+P00060,2026-04-13,Dermatology,Dr. Iyer,18,Female,6,5,"Wonderful experience, everyone was professional and caring."
+P00453,2026-04-13,ENT,Dr. Pillai,35,Female,21,4,"Excellent care, the nurses checked on me regularly and were kind."
+P00299,2026-04-14,Gynecology,Dr. Desai,14,Male,15,3,The service was acceptable but could be improved in some areas.
+P00140,2026-04-15,Cardiology,Dr. Kapoor,83,Male,10,2,The room was not very clean and the wait was uncomfortable.
+P00541,2026-04-15,Dermatology,Dr. Bose,88,Female,51,1,Billing was confusing and nobody could explain the charges clearly.
+P00491,2026-04-16,Pediatrics,Dr. Sharma,43,Male,32,4,"Wonderful experience, everyone was professional and caring."
+P00261,2026-04-17,Dermatology,Dr. Iyer,45,Male,22,4,Very short wait time and the staff was friendly throughout.
+P00105,2026-04-18,Dermatology,Dr. Iyer,16,Other,36,5,"Wonderful experience, everyone was professional and caring."
+P00255,2026-04-19,Gynecology,Dr. Desai,87,Female,25,4,I felt genuinely heard by my doctor. Great experience overall.
+P00260,2026-04-20,Cardiology,Dr. Kapoor,87,Other,23,5,"Wonderful experience, everyone was professional and caring."
+P00579,2026-04-20,Gynecology,Dr. Menon,90,Male,14,5,The doctor was extremely attentive and explained everything clearly.
+P00130,2026-04-21,Dermatology,Dr. Iyer,90,Female,31,3,"The visit was okay, nothing special but nothing bad either."
+P00360,2026-04-21,General Medicine,Dr. Gupta,48,Other,44,4,I felt genuinely heard by my doctor. Great experience overall.
+P00418,2026-04-21,General Medicine,Dr. Reddy,65,Female,28,3,"The visit was okay, nothing special but nothing bad either."
+P00359,2026-04-22,ENT,Dr. Joshi,37,Female,19,2,The staff was rude and unhelpful during my visit.
+P00064,2026-04-23,ENT,Dr. Pillai,54,Male,50,2,I did not feel my concerns were taken seriously by the doctor.
+P00025,2026-04-24,ENT,Dr. Pillai,7,Other,15,1,Long wait times and the facility felt disorganized.
+P00580,2026-04-27,ENT,Dr. Joshi,24,Male,53,3,"The doctor was fine, though the appointment felt a bit rushed."
+P00106,2026-04-29,ENT,Dr. Pillai,32,Female,12,4,Quick diagnosis and the treatment plan was explained in detail.
+P00422,2026-05-01,Cardiology,Dr. Mehta,17,Other,38,1,"I waited over an hour past my appointment time, very frustrating."
+P00081,2026-05-03,Emergency,Dr. Khan,83,Other,2,2,The staff was rude and unhelpful during my visit.
+P00168,2026-05-03,Dermatology,Dr. Bose,65,Male,9,4,The doctor was patient and answered all of my questions calmly.
+P00522,2026-05-03,Orthopedics,Dr. Singh,79,Other,29,1,"Disappointing experience, the follow up instructions were unclear."
+P00557,2026-05-03,Dermatology,Dr. Bose,81,Male,15,5,"Wonderful experience, everyone was professional and caring."
+P00065,2026-05-04,Cardiology,Dr. Kapoor,1,Female,23,4,Quick diagnosis and the treatment plan was explained in detail.
+P00338,2026-05-04,Cardiology,Dr. Mehta,10,Male,3,5,"Wonderful experience, everyone was professional and caring."
+P00549,2026-05-05,Cardiology,Dr. Kapoor,70,Male,12,5,"Excellent care, the nurses checked on me regularly and were kind."
+P00271,2026-05-06,Emergency,Dr. Khan,27,Female,17,3,"Average waiting time, the consultation was fairly standard."
+P00516,2026-05-06,Gynecology,Dr. Menon,27,Other,20,3,"The staff were courteous, the process took the usual amount of time."
+P00126,2026-05-09,Pediatrics,Dr. Nair,38,Other,41,5,Very short wait time and the staff was friendly throughout.
+P00425,2026-05-09,General Medicine,Dr. Gupta,9,Female,49,3,"The doctor was fine, though the appointment felt a bit rushed."
+P00547,2026-05-09,Emergency,Dr. Khan,48,Other,15,5,I was seen quickly and the whole visit felt well organized.
+P00077,2026-05-11,Emergency,Dr. Das,60,Female,37,3,"Average waiting time, the consultation was fairly standard."
+P00334,2026-05-12,Neurology,Dr. Verma,44,Other,12,4,The doctor was extremely attentive and explained everything clearly.
+P00019,2026-05-13,Orthopedics,Dr. Singh,9,Other,28,3,The service was acceptable but could be improved in some areas.
+P00488,2026-05-14,Neurology,Dr. Chatterjee,6,Female,40,5,I felt genuinely heard by my doctor. Great experience overall.
+P00332,2026-05-15,Neurology,Dr. Chatterjee,42,Other,5,2,The doctor seemed rushed and did not answer my questions properly.
+P00108,2026-05-17,General Medicine,Dr. Reddy,20,Female,50,2,Long wait times and the facility felt disorganized.
+P00141,2026-05-18,ENT,Dr. Joshi,57,Male,38,2,Poor communication from the front desk about my reports.
+P00099,2026-05-19,Pediatrics,Dr. Nair,12,Female,20,5,"Excellent care, the nurses checked on me regularly and were kind."
+P00322,2026-05-19,Gynecology,Dr. Menon,54,Other,41,4,The doctor was patient and answered all of my questions calmly.
+P00576,2026-05-19,Gynecology,Dr. Menon,25,Female,39,1,"I waited over an hour past my appointment time, very frustrating."
+P00164,2026-05-21,Orthopedics,Dr. Singh,60,Other,35,5,The doctor was patient and answered all of my questions calmly.
+P00207,2026-05-21,Pediatrics,Dr. Sharma,4,Female,14,4,"Wonderful experience, everyone was professional and caring."
+P00534,2026-05-22,Cardiology,Dr. Mehta,57,Male,2,3,"Reasonable experience overall, no major complaints or praises."
+P00266,2026-05-23,Pediatrics,Dr. Nair,7,Female,25,5,Quick diagnosis and the treatment plan was explained in detail.
+P00011,2026-05-27,Neurology,Dr. Verma,51,Other,16,3,The service was acceptable but could be improved in some areas.
+P00203,2026-05-27,Cardiology,Dr. Mehta,67,Female,34,4,The doctor was patient and answered all of my questions calmly.
+P00348,2026-05-29,Emergency,Dr. Das,54,Female,32,4,Very short wait time and the staff was friendly throughout.
+P00213,2026-05-30,General Medicine,Dr. Gupta,83,Male,11,3,The service was acceptable but could be improved in some areas.
+P00358,2026-05-30,Neurology,Dr. Verma,87,Male,40,1,"Disappointing experience, the follow up instructions were unclear."
+P00494,2026-05-30,Orthopedics,Dr. Rao,14,Female,23,4,The facility was clean and the process was smooth and efficient.
+P00439,2026-05-31,Orthopedics,Dr. Rao,76,Female,41,3,"The doctor was fine, though the appointment felt a bit rushed."
+P00169,2026-06-01,Neurology,Dr. Verma,83,Male,50,4,"Wonderful experience, everyone was professional and caring."
+P00036,2026-06-03,Orthopedics,Dr. Singh,34,Male,12,4,Very short wait time and the staff was friendly throughout.
+P00416,2026-06-03,Orthopedics,Dr. Rao,52,Male,2,4,"Wonderful experience, everyone was professional and caring."
+P00016,2026-06-04,General Medicine,Dr. Gupta,14,Other,38,3,"Reasonable experience overall, no major complaints or praises."
+P00148,2026-06-04,Neurology,Dr. Verma,28,Male,10,4,I felt genuinely heard by my doctor. Great experience overall.
+P00167,2026-06-04,Orthopedics,Dr. Singh,50,Female,2,5,The doctor was extremely attentive and explained everything clearly.
+P00429,2026-06-04,Gynecology,Dr. Menon,39,Male,44,2,The doctor seemed rushed and did not answer my questions properly.
+P00227,2026-06-06,Pediatrics,Dr. Sharma,52,Other,32,5,The doctor was patient and answered all of my questions calmly.
+P00254,2026-06-07,Gynecology,Dr. Desai,58,Male,15,5,"Wonderful experience, everyone was professional and caring."
+P00354,2026-06-08,Gynecology,Dr. Menon,47,Male,41,3,The service was acceptable but could be improved in some areas.
+P00424,2026-06-08,Orthopedics,Dr. Singh,85,Female,14,5,I was seen quickly and the whole visit felt well organized.
+P00449,2026-06-08,Pediatrics,Dr. Sharma,10,Other,22,5,The doctor was patient and answered all of my questions calmly.
+P00548,2026-06-08,Gynecology,Dr. Desai,36,Female,57,1,The appointment got delayed with no updates given to patients.
+P00471,2026-06-09,Pediatrics,Dr. Nair,39,Other,15,4,"Wonderful experience, everyone was professional and caring."
+P00218,2026-06-12,Pediatrics,Dr. Nair,72,Male,51,1,The room was not very clean and the wait was uncomfortable.
+P00221,2026-06-12,Pediatrics,Dr. Nair,60,Female,40,2,I did not feel my concerns were taken seriously by the doctor.
+P00513,2026-06-13,ENT,Dr. Joshi,52,Female,33,4,I was seen quickly and the whole visit felt well organized.
+P00080,2026-06-14,General Medicine,Dr. Gupta,25,Male,54,2,I did not feel my concerns were taken seriously by the doctor.
+P00510,2026-06-15,Cardiology,Dr. Mehta,47,Female,17,4,The doctor was patient and answered all of my questions calmly.
+P00537,2026-06-15,ENT,Dr. Joshi,2,Other,18,5,"Wonderful experience, everyone was professional and caring."
+P00582,2026-06-18,Gynecology,Dr. Desai,86,Male,11,5,The facility was clean and the process was smooth and efficient.
+P00583,2026-06-18,Pediatrics,Dr. Sharma,16,Female,15,4,The doctor was extremely attentive and explained everything clearly.
+P00465,2026-06-19,Neurology,Dr. Chatterjee,48,Other,53,1,I did not feel my concerns were taken seriously by the doctor.
+P00474,2026-06-20,ENT,Dr. Joshi,14,Male,30,3,"The visit was okay, nothing special but nothing bad either."
+P00565,2026-06-21,Cardiology,Dr. Kapoor,11,Male,27,3,"It was an ordinary visit, similar to other clinics I have been to."
+P00020,2026-06-25,Pediatrics,Dr. Nair,78,Female,20,4,"Wonderful experience, everyone was professional and caring."
+P00252,2026-06-25,Orthopedics,Dr. Rao,47,Male,22,4,Very short wait time and the staff was friendly throughout.
+P00524,2026-06-27,Neurology,Dr. Verma,55,Male,2,5,The doctor was patient and answered all of my questions calmly.
+P00152,2026-06-28,Cardiology,Dr. Mehta,28,Female,13,4,"Amazing service, the reception staff were polite and helpful."
+P00468,2026-06-28,Gynecology,Dr. Desai,7,Other,14,5,I was seen quickly and the whole visit felt well organized.
+P00599,2026-06-29,Orthopedics,Dr. Singh,50,Male,35,3,"Average waiting time, the consultation was fairly standard."
